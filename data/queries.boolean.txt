@@ -1,0 +1,8 @@
+1 Séminaire 
+2 baccalauréat AND diplôme
+3 licence OR master
+4 inscription AND NOT master
+5 "attestation provisoire"
+6 "diplôme étranger" AND inscription
+7 #15(inscription,université)
+8 #5(licence,master)
